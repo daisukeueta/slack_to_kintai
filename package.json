@@ -1,0 +1,29 @@
+{
+  "name": "slack-to-kintai",
+  "version": "1.0.0",
+  "description": "Slack勤怠メッセージをCSVに集計するツール",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "dependencies": {
+    "@slack/web-api": "^7.0.2",
+    "csv-stringify": "^6.4.5",
+    "date-fns": "^3.3.1",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.8",
+    "@types/node": "^20.11.17",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
